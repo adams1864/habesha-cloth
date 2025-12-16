@@ -1,6 +1,7 @@
 import { Header } from "@/components/landing/Header";
 import { FilterBar } from "@/components/landing/FilterBar";
 import { FeaturedBundle } from "@/components/landing/FeaturedBundle";
+import { HeroSection } from "@/components/landing/HeroSection";
 import { ProductGrid } from "@/components/landing/ProductGrid";
 import { Footer } from "@/components/landing/Footer";
 import { getProducts } from "@/lib/api";
@@ -48,16 +49,36 @@ export default async function Page({ params: _params }: PageProps) {
   return (
     <div className="flex min-h-screen w-full flex-col">
       <Header />
-      <main className="container mx-auto flex-1 px-4 py-8 sm:px-6 lg:px-8">
+
+      {/* Hero Section (uses local images from /public) */}
+      <HeroSection />
+
+      {/* Products Section */}
+      <main
+        id="products"
+        className="container mx-auto flex-1 px-4 py-12 sm:px-6 lg:px-8"
+      >
         <div className="mx-auto max-w-7xl">
           <div className="mb-8 flex flex-col items-start justify-between gap-4 md:flex-row md:items-center">
-            <h2 className="text-3xl font-bold tracking-tight">Baby Clothing</h2>
+            <div>
+              <h2 className="text-3xl font-bold tracking-tight text-gray-900">
+                Our Collection
+              </h2>
+              <p className="mt-2 text-gray-600">
+                Handcrafted baby clothing made with love
+              </p>
+            </div>
             <FilterBar />
           </div>
-          <FeaturedBundle />
+
+          <div id="bundles">
+            <FeaturedBundle />
+          </div>
+
           <ProductGrid products={availableProducts} />
         </div>
       </main>
+
       <Footer />
     </div>
   );
