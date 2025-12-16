@@ -32,9 +32,9 @@ export function HeroSection() {
             </h1>
 
             <p className="mt-6 text-lg text-gray-600 max-w-xl mx-auto lg:mx-0 leading-relaxed">
-              Discover our collection of beautiful, expandable baby clothes
+              Discover our collection of beautiful, adjustable baby clothes
               rooted in Ethiopian culture. Designed for growth, comfort, and
-              style – because your little one deserves the best.
+              style because your little one deserves the best.
             </p>
 
             <div className="mt-8 flex flex-col gap-4 sm:flex-row sm:justify-center lg:justify-start">
@@ -70,13 +70,13 @@ export function HeroSection() {
               </div>
               <div className="text-center lg:text-left">
                 <p className="text-2xl font-bold text-[#d6001c] sm:text-3xl">
-                  0-3
+                  0-2
                 </p>
                 <p className="text-sm text-gray-500 mt-1">Years Range</p>
               </div>
               <div className="text-center lg:text-left">
                 <p className="text-2xl font-bold text-[#d6001c] sm:text-3xl">
-                  500+
+                  10+
                 </p>
                 <p className="text-sm text-gray-500 mt-1">Happy Families</p>
               </div>
